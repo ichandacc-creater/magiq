@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090b18">
+  <title>Magiq Worqs - Creative Studio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site-intro" id="site-intro" role="region" aria-label="Magiq Worqs opening animation">
+    <video class="intro-video" id="intro-video" autoplay muted playsinline preload="auto" poster="assets/portfolio pic.png" aria-hidden="true">
+      <source src="assets/sikkar.mp4" type="video/mp4">
+    </video>
+    <div class="intro-shade"></div>
+    <div class="intro-caption">
+      <img src="assets/Magiq Worqs Logo 1.png" alt="">
+      <p>Cold tricks out.<br><strong>Magiq begins.</strong></p>
+    </div>
+    <button class="intro-skip" id="intro-skip" type="button">Skip intro <span aria-hidden="true">↗</span></button>
+  </div>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Magiq Worqs home">
+      <img src="assets/Magiq Worqs Logo 1.png" alt="" class="brand-mark">
+      <span>Magiq</span><strong>Worqs</strong>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+      <span></span><span></span>
+      <span class="sr-only">Toggle menu</span>
+    </button>
+
+    <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+      <a class="active" href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#niche">Our niche</a>
+      <a href="#rates">Rates</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Pan-African creative &amp; PR agency</p>
+        <h1>Ideas that<br><em>move</em> culture.</h1>
+        <p class="hero-lede">We build brands, campaigns and digital experiences that turn attention into lasting impact.</p>
+        <a class="cta" href="#projects">Explore our work <span aria-hidden="true">↗</span></a>
+      </div>
+
+      <div class="hero-art reveal">
+        <div class="hero-glow"></div>
+        <img src="assets/portfolio pic.png" alt="Creative seated in a futuristic white fashion set">
+      </div>
+
+      <div class="hero-index" aria-hidden="true">
+        <span>01</span>
+        <i></i>
+        <span>05</span>
+      </div>
+    </section>
+
+    <div class="motion-strip" aria-label="Creative disciplines">
+      <div class="motion-track">
+        <span>Brand systems</span><i>✦</i>
+        <span>Motion design</span><i>✦</i>
+        <span>Art direction</span><i>✦</i>
+        <span>Digital experiences</span><i>✦</i>
+        <span>Brand systems</span><i>✦</i>
+        <span>Motion design</span><i>✦</i>
+        <span>Art direction</span><i>✦</i>
+        <span>Digital experiences</span><i>✦</i>
+      </div>
+    </div>
+
+    <section id="niche" class="niche section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Explore what we create</p>
+        <h2>Our niche</h2>
+      </div>
+      <div class="folder-grid reveal" aria-label="Filter portfolio by creative niche">
+        <button class="folder-card is-active" type="button" data-filter="all" aria-pressed="true">
+          <span class="folder-shape"><span>ALL</span></span>
+          <span class="folder-label">All work</span>
+          <span class="folder-count">06 projects</span>
+        </button>
+        <button class="folder-card" type="button" data-filter="branding" aria-pressed="false">
+          <span class="folder-shape folder-green"><span>01</span></span>
+          <span class="folder-label">Brand identity</span>
+          <span class="folder-count">01 project</span>
+        </button>
+        <button class="folder-card" type="button" data-filter="campaign" aria-pressed="false">
+          <span class="folder-shape"><span>02</span></span>
+          <span class="folder-label">Campaigns</span>
+          <span class="folder-count">01 project</span>
+        </button>
+        <button class="folder-card" type="button" data-filter="social" aria-pressed="false">
+          <span class="folder-shape folder-green"><span>03</span></span>
+          <span class="folder-label">Social design</span>
+          <span class="folder-count">01 project</span>
+        </button>
+        <button class="folder-card" type="button" data-filter="print" aria-pressed="false">
+          <span class="folder-shape"><span>04</span></span>
+          <span class="folder-label">Print &amp; OOH</span>
+          <span class="folder-count">01 project</span>
+        </button>
+        <button class="folder-card" type="button" data-filter="digital" aria-pressed="false">
+          <span class="folder-shape folder-green"><span>05</span></span>
+          <span class="folder-label">Digital design</span>
+          <span class="folder-count">01 project</span>
+        </button>
+        <button class="folder-card" type="button" data-filter="art-direction" aria-pressed="false">
+          <span class="folder-shape"><span>06</span></span>
+          <span class="folder-label">Art direction</span>
+          <span class="folder-count">01 project</span>
+        </button>
+      </div>
+    </section>
+
+    <section id="about" class="about section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Who we are</p>
+        <h2>About MagiqWorqs</h2>
+      </div>
+      <div class="about-grid">
+        <p class="about-intro reveal">A dynamic Pan-African creative and PR agency delivering bold brands, campaigns and digital experiences.</p>
+        <div class="about-copy reveal">
+          <p>At MagiqWorqs, we believe every brand carries a unique spark capable of creating meaningful impact. Our mission is to unlock that spark through premium creative execution, refined storytelling and culturally relevant experiences.</p>
+          <p>We combine strategy, design and technology to create work that is distinctive, memorable and built to move people.</p>
+        </div>
+      </div>
+      <img class="about-symbol" src="assets/logo with light.png" alt="">
+    </section>
+
+    <section id="services" class="services section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">What we do</p>
+        <h2>Our services</h2>
+      </div>
+
+      <div class="service-list">
+        <article class="service reveal">
+          <span class="service-number">01</span>
+          <div>
+            <h3>Brand Identity</h3>
+            <p>Logo systems, color direction and visual language made to be remembered.</p>
+          </div>
+        </article>
+        <article class="service reveal">
+          <span class="service-number">02</span>
+          <div>
+            <h3>Social Campaigns</h3>
+            <p>Poster-led, magnetizing brand visuals designed to attract attention and action.</p>
+          </div>
+        </article>
+        <article class="service reveal">
+          <span class="service-number">03</span>
+          <div>
+            <h3>Growth Design</h3>
+            <p>Creative strategy and ad-ready visual systems built to turn curiosity into leads.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="rates" class="rates section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Clear starting points</p>
+        <h2>Rate card</h2>
+      </div>
+      <p class="rates-intro reveal">Choose a package to get started. Every quote can be tailored to your brief.</p>
+      <div class="rates-grid">
+        <a class="rate-card reveal" href="mailto:info@magiqworqs.com?subject=Design%20Only%20package">
+          <span class="rate-number">01 / DESIGN</span>
+          <h3>Design <em>only</em></h3>
+          <ul><li>20 static designs</li><li>Multi-platform formats</li><li>Brand consistency</li><li>Artwork delivery</li></ul>
+          <p class="rate-price"><strong>$500</strong><span>/ month</span></p>
+          <span class="rate-cta">Choose package <b>↗</b></span>
+        </a>
+        <a class="rate-card reveal" href="mailto:info@magiqworqs.com?subject=Social%20Media%20Management%20package">
+          <span class="rate-number">02 / SOCIAL</span>
+          <h3>Social media <em>management</em></h3>
+          <ul><li>Account management</li><li>Content scheduling</li><li>Community management</li><li>Monthly reporting</li></ul>
+          <p class="rate-price"><strong>$450</strong><span>/ month</span></p>
+          <span class="rate-cta">Choose package <b>↗</b></span>
+        </a>
+        <a class="rate-card rate-featured reveal" href="mailto:info@magiqworqs.com?subject=Creative%20Design%20package">
+          <span class="rate-number">03 / CREATIVE</span>
+          <h3>Creative <em>design</em></h3>
+          <ul><li>12 artworks monthly</li><li>3 designs weekly</li><li>Social-media ready</li><li>Platform resizing</li></ul>
+          <p class="rate-price"><strong>$750</strong><span>/ month</span></p>
+          <span class="rate-cta">Choose package <b>↗</b></span>
+        </a>
+        <a class="rate-card reveal" href="mailto:info@magiqworqs.com?subject=Growth%20package">
+          <span class="rate-number">04 / GROWTH</span>
+          <h3>Growth <em>package</em></h3>
+          <ul><li>Social media management</li><li>12 static designs</li><li>Content planning</li><li>Monthly reporting</li></ul>
+          <p class="rate-price"><strong>$1,500</strong><span>/ month</span></p>
+          <span class="rate-cta">Choose package <b>↗</b></span>
+        </a>
+        <a class="rate-card rate-featured reveal" href="mailto:info@magiqworqs.com?subject=Premium%20Growth%20package">
+          <span class="rate-number">05 / PREMIUM</span>
+          <h3>Premium <em>growth</em></h3>
+          <ul><li>Social media management</li><li>4 reels + 12 static designs</li><li>Strategic meeting</li><li>Performance reports</li></ul>
+          <p class="rate-price"><strong>$2,500</strong><span>/ month</span></p>
+          <span class="rate-cta">Choose package <b>↗</b></span>
+        </a>
+        <a class="rate-card reveal" href="mailto:info@magiqworqs.com?subject=Content%20package">
+          <span class="rate-number">06 / CONTENT</span>
+          <h3>Content <em>package</em></h3>
+          <ul><li>3 reels</li><li>10 static designs</li><li>Content strategy</li><li>Social media support</li></ul>
+          <p class="rate-price"><strong>$1,500</strong><span>/ month</span></p>
+          <span class="rate-cta">Choose package <b>↗</b></span>
+        </a>
+      </div>
+      <p class="rates-note reveal">Need something different? <a href="mailto:info@magiqworqs.com?subject=Custom%20design%20quote">Request a custom quote.</a></p>
+    </section>
+
+    <section id="projects" class="projects section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Selected work</p>
+        <h2>Projects</h2>
+      </div>
+
+      <div id="work-gallery" class="work-gallery">
+        <article class="work-card reveal" data-category="social">
+          <img src="assets/project-social.jpg" alt="Social media design system for a mobile retail brand" loading="lazy">
+          <div class="work-caption"><p>Social design</p><h3>Mobile Champion</h3></div>
+        </article>
+        <article class="work-card reveal" data-category="campaign">
+          <img src="assets/project-campaign.jpg" alt="Mining industry communications and campaign artwork" loading="lazy">
+          <div class="work-caption"><p>Campaign system</p><h3>KCM / Vedanta</h3></div>
+        </article>
+        <article class="work-card reveal" data-category="branding">
+          <img src="assets/project-branding.jpg" alt="Corporate identity applications for Tygrit" loading="lazy">
+          <div class="work-caption"><p>Brand identity</p><h3>Tygrit</h3></div>
+        </article>
+        <article class="work-card reveal" data-category="print">
+          <img src="assets/project-outdoor.jpg" alt="Outdoor advertising and brand campaign presentation" loading="lazy">
+          <div class="work-caption"><p>Print &amp; outdoor</p><h3>Kozo Hotels</h3></div>
+        </article>
+        <article class="work-card reveal" data-category="art-direction">
+          <img src="assets/project-culture.jpg" alt="Vibrant cultural campaign artwork" loading="lazy">
+          <div class="work-caption"><p>Art direction</p><h3>Tuli Mu Weldi</h3></div>
+        </article>
+        <article class="work-card reveal" data-category="digital">
+          <img src="assets/project-digital.jpg" alt="Digital advertising and media buying campaign" loading="lazy">
+          <div class="work-caption"><p>Digital campaign</p><h3>KCM / HAHZ</h3></div>
+        </article>
+      </div>
+      <p class="gallery-empty" hidden>No projects in this niche yet.</p>
+    </section>
+
+    <section id="contact" class="contact section">
+      <p class="eyebrow reveal">Start a conversation</p>
+      <h2 class="reveal">Let's create<br><em>something unforgettable.</em></h2>
+      <a class="contact-button reveal" href="mailto:info@magiqworqs.com">Tell us about your project <span>↗</span></a>
+      <div class="contact-details reveal">
+        <a href="mailto:info@magiqworqs.com">info@magiqworqs.com</a>
+        <a href="mailto:magiqdepartment@magiqworqs.com">magiqdepartment@magiqworqs.com</a>
+        <a href="https://instagram.com/magiqworqdepartment" target="_blank" rel="noreferrer">@magiqworqdepartment</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#home">
+      <img src="assets/Magiq Worqs Logo 1.png" alt="" class="brand-mark">
+      <span>Magiq</span><strong>Worqs</strong>
+    </a>
+    <p>© <span id="year"></span> MagiqWorqs</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
